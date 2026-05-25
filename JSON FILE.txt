@@ -1,0 +1,15 @@
+Message ID: 01
+Message Hash: 01:1::HEYMOMMY
+Recipient: +27725612545
+Content: Hey Mommy
+-----------------------
+Message ID: 02
+Message Hash: 02:2::HOWYOU?
+Recipient: +27725612545
+Message: How are you?
+-----------------------
+Message ID: 02
+Message Hash: 02:2::IKEY
+Recipient: +27727574613
+Message: I lost my key
+-----------------------
